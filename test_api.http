@@ -1,0 +1,16 @@
+### Create a New Task
+POST http://127.0.0.1:8000/api/tasks
+Content-Type: application/json
+Accept: application/json
+
+{
+  "title": "Finish Junior PHP Task",
+  "description": "Upload code to GitHub and send link",
+  "status": "pending"
+}
+
+###
+
+### Get All Tasks
+GET http://127.0.0.1:8000/api/tasks
+Accept: application/json
